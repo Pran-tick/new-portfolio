@@ -1,0 +1,25 @@
+import type { Metadata } from "next";
+import "./globals.css";
+import localFont from "next/font/local";
+
+const recoleta = localFont({
+  src: "../public/fonts/Recoleta-Bold.ttf",
+  variable: "--font-recoleta",
+});
+
+export const metadata: Metadata = {
+  title: "Prantik Verma | Portfolio",
+  description: "Portfolio",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body className={`${recoleta.variable}`}>{children}</body>
+    </html>
+  );
+}
