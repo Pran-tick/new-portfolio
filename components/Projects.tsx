@@ -140,7 +140,9 @@ const Projects = () => {
             </Link>
           </div>
           <div className="flex justify-between items-center gap-2 pt-4 pb-2 px-3">
-            <div className="text-2xl font-bold font-inter">Landing Page</div>
+            <div className="text-2xl font-bold font-inter">
+              Shirley Landing Page
+            </div>
           </div>
           <div className="px-3 text-neutral-400 italic">
             Developed a visually stunning landing page using GSAP for
